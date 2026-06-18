@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+crewai
+langchain-google-genai
+langchain-community
+python-dotenv
+pdfplumber
+python-multipart
+duckduckgo-search
+pydantic
